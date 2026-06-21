@@ -23,7 +23,7 @@ A simple task manager application built with PHP to help you manage your tasks e
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/karanbansile/Task_Manager-PHP-.git
+git clone https://github.com/karanbansile/TaskManagerPHP.git
 ```
 
 2. **Navigate to the project directory:**
